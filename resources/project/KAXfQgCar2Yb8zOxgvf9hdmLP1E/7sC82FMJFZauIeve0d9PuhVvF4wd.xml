@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Info File="scripts/startup.m" GroupUUID="90e1b071-6030-4a37-acd9-947da57ebf90" Icon="" Name="Start" Type="StartUp" Visible="1">
+    <Extension Name="StartUpPrev" Value="HEAD"/>
+</Info>
